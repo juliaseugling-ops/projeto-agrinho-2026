@@ -1,0 +1,1 @@
+Este projeto foi desenvolvido para o Programa Agrinho com o objetivo de conectar o conhecimento da sala de aula com a realidade do campo. Focando na sustentabilidade e na preservação ambiental, o trabalho apresenta soluções práticas para o uso consciente dos recursos naturais, mostrando como as ações no campo impactam diretamente a vida na cidade e o futuro do nosso planeta.
